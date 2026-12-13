@@ -8,23 +8,14 @@
     <title>Отчеты уроков по модулям</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <aside class="sidebar">
       <header class="catalog-header">
-        <div class="brand-row">
-          <a class="brand" href="#" aria-label="Отчётник! — главная">
-            <span class="brand-mark"><span></span><span></span><span></span></span>
-            <span class="brand-name">отчётник<span>!</span></span>
-          </a>
-          <button class="brand-photo-button" type="button" aria-label="Увеличить изображение" aria-pressed="false">
-            <img class="brand-photo" src="assets/logo-side-image.png" alt="" />
-          </button>
-        </div>
         <h1>Отчеты по модулям</h1>
-        <p>Выберите модуль и урок, затем скопируйте название или отчет</p>
+        <p>Выберите модуль и урок, затем скопируйте название урока или отчёт</p>
         <label class="search-box" for="module-search">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.2 4.2"></path></svg>
           <input id="module-search" type="search" placeholder="Найти модуль..." autocomplete="off" />
@@ -33,7 +24,12 @@
         <div class="catalog-count"><span id="module-count">—</span> модулей <i></i> <span id="lesson-total">—</span> уроков</div>
       </header>
 
-      <nav class="module-list" id="module-list" aria-label="Список модулей"></nav>
+      <main class="catalog-layout">
+        <nav class="module-list" id="module-list" aria-label="Список модулей"></nav>
+        <section class="lesson-panel" id="lesson-panel" aria-label="Просмотр отчета" aria-live="polite">
+          <div class="panel-empty">Выберите модуль, чтобы посмотреть уроки и текст отчёта.</div>
+        </section>
+      </main>
 
       <footer class="credit" aria-label="Made by Codex">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.8 8 4.6v9.2l-8 4.6-8-4.6V7.4l8-4.6Z"></path><path d="m10 8.5-3 3.5 3 3.5M14 8.5l3 3.5-3 3.5"></path></svg>
